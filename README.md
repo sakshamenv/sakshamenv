@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I am Saksham Bhardwaj!
 
-<!--
-**sakshamenv/sakshamenv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 B.Tech CSE Student at K.R. Mangalam University.
+- 📅 Batch: 2026–2030.
+- 💻 Interested in software development and Full-Stack Development.
+- 🌱 Currently learning Linux shell scripting, Git/GitHub workflows, and Python.
 
-Here are some ideas to get you started:
+## Interests
+- Full-Stack Development
+- Software Engineering
+- Problem Solving
+- Building practical software projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+| Category | Skills |
+|---|---|
+| Languages | Python, JavaScript, HTML, CSS |
+| Tools | Git, GitHub, VS Code, Linux |
+| Concepts | Programming Fundamentals, Version Control, Problem Solving |
+
+## Featured Project
+
+### CSE103 Lab – LAB 3
+A hands-on Git and GitHub laboratory project demonstrating repository creation, branching, commits, merging, and version control workflows.
+
+**Repository:** https://github.com/sakshamenv/cse103-lab-LAB3
+
+## Currently Working On
+- Strengthening programming fundamentals.
+- Learning Linux and shell scripting.
+- Practising Git and GitHub workflows.
+- Developing my software engineering skills.
+
+## Connect With Me
+- **LinkedIn:** www.linkedin.com/in/saksham-undefined-9a0929425
+- **Email:** saksham.environmental.day@gmail.com
