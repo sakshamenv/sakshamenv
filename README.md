@@ -34,5 +34,5 @@ A hands-on Git and GitHub laboratory project demonstrating repository creation, 
 - Developing my software engineering skills.
 
 ## Connect With Me
-- **LinkedIn:** www.linkedin.com/in/saksham-undefined-9a0929425
+- **LinkedIn:** https://www.linkedin.com/in/saksham-bhardwaj-9a0929425
 - **Email:** saksham.environmental.day@gmail.com
