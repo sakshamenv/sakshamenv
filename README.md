@@ -20,7 +20,10 @@
 | Tools | Git, GitHub, VS Code, Linux |
 | Concepts | Programming Fundamentals, Version Control, Problem Solving |
 
-## Featured Project
+## Featured Projects
+
+### [DeveloperPortfolio](https://github.com/sakshamenv/DeveloperPortfolio)
+My semester capstone combines Ubuntu system documentation, Bash backups and REST API analysis with jq and Python. [View my portfolio](https://sakshamenv.github.io/DeveloperPortfolio/).
 
 ### CSE103 Lab – LAB 3
 A hands-on Git and GitHub laboratory project demonstrating repository creation, branching, commits, merging, and version control workflows.
